@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>CodeAlpha Image Gallery</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <header class="site-header" id="top">
+      <nav class="nav glass-panel" aria-label="Main navigation">
+        <a class="brand" href="#top">Image Gallery</a>
+        <button class="theme-toggle" id="themeToggle" type="button" aria-label="Toggle dark mode">
+          <span class="theme-icon" aria-hidden="true">☾</span>
+        </button>
+      </nav>
+
+      <section class="hero">
+        <p class="eyebrow">CodeAlpha Task 1</p>
+        <h1>Explore a responsive visual gallery</h1>
+        <p class="hero-text">
+          Browse curated images by category, open them in a smooth lightbox, and navigate with buttons or keyboard shortcuts.
+        </p>
+      </section>
+    </header>
+
+    <main class="page-content">
+      <!-- Category buttons are handled by JavaScript without reloading the page. -->
+      <section class="toolbar glass-panel" aria-label="Gallery filters">
+        <button class="filter-btn active" type="button" data-filter="all">All</button>
+        <button class="filter-btn" type="button" data-filter="nature">Nature</button>
+        <button class="filter-btn" type="button" data-filter="animals">Animals</button>
+        <button class="filter-btn" type="button" data-filter="technology">Technology</button>
+        <button class="filter-btn" type="button" data-filter="travel">Travel</button>
+      </section>
+
+      <section class="gallery" id="gallery" aria-label="Image gallery"></section>
+    </main>
+
+    <!-- Lightbox modal appears when a gallery image is selected. -->
+    <div class="lightbox" id="lightbox" aria-modal="true" role="dialog" aria-label="Image preview">
+      <button class="lightbox-close" id="closeLightbox" type="button" aria-label="Close lightbox">&times;</button>
+      <button class="lightbox-control lightbox-prev" id="prevImage" type="button" aria-label="Previous image">&#10094;</button>
+
+      <figure class="lightbox-content">
+        <img id="lightboxImage" src="" alt="" />
+        <figcaption id="lightboxCaption"></figcaption>
+      </figure>
+
+      <button class="lightbox-control lightbox-next" id="nextImage" type="button" aria-label="Next image">&#10095;</button>
+    </div>
+
+    <script src="script.js"></script>
+  </body>
+</html>
